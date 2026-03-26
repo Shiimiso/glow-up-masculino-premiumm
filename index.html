@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Glow Up Masculino Premium</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:#fff;
+margin:0;
+overflow-x:hidden;
+}
+
+header{
+text-align:center;
+padding:30px;
+}
+
+header h1{
+margin:0;
+font-size:32px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(12px);
+padding:25px;
+margin-bottom:20px;
+border-radius:12px;
+animation:fade 0.6s ease;
+}
+
+@keyframes fade{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+input, textarea, select{
+width:100%;
+padding:12px;
+margin-top:10px;
+margin-bottom:15px;
+border-radius:8px;
+border:none;
+background:#111;
+color:#fff;
+}
+
+button{
+background:linear-gradient(to right,#00c6ff,#0072ff);
+border:none;
+padding:12px 20px;
+border-radius:8px;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+opacity:0.9;
+}
+
+.hidden{
+display:none;
+}
+
+/* PROGRESS BAR */
+.progress{
+width:100%;
+height:8px;
+background:#222;
+border-radius:10px;
+margin-bottom:15px;
+overflow:hidden;
+}
+
+.progress-bar{
+height:100%;
+width:0%;
+background:linear-gradient(to right,#00c6ff,#0072ff);
+transition:0.4s;
+}
+
+.metodo{
+display:none;
+text-align:center;
+}
+
+.metodo img{
+width:100%;
+max-width:420px;
+border-radius:12px;
+margin-bottom:15px;
+}
+
+.contador{
+margin-bottom:10px;
+opacity:0.8;
+}
+
+footer{
+text-align:center;
+padding:20px;
+opacity:0.7;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Glow Up Masculino</h1>
+<p>Versão Premium</p>
+</header>
+
+<div class="container">
+
+<!-- CADASTRO -->
+<div class="card" id="cadastro">
+
+<h2>Cadastro</h2>
+
+<input id="nome" placeholder="Nome completo">
+<input id="nascimento" type="date">
+<input id="pais" placeholder="País">
+<input id="email" placeholder="Email">
+
+<select id="nivel">
+<option value="">Teu nível atual</option>
+<option>Iniciante</option>
+<option>Intermediário</option>
+<option>Avançado</option>
+</select>
+
+<button onclick="entrar()">Continuar</button>
+
+</div>
+
+<!-- PERGUNTAS -->
+<div class="card hidden" id="perguntas">
+
+<h2>Perguntas rápidas</h2>
+
+<p>1. Qual hábito mais te atrasa hoje?</p>
+<textarea id="p1"></textarea>
+
+<p>2. Se fosses disciplinado por 6 meses, o que mudaria?</p>
+<textarea id="p2"></textarea>
+
+<button onclick="mostrarMetodos()">Desbloquear Métodos</button>
+
+</div>
+
+<!-- MÉTODOS -->
+<div class="card hidden" id="manual">
+
+<div class="progress">
+<div class="progress-bar" id="barra"></div>
+</div>
+
+<div class="contador" id="contador">Método 1 de 8</div>
+
+<div class="metodo" id="m0">
+<img src="https://images.unsplash.com/photo-1590080879000-3f25c3b046aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxMjA3fDB8MHxzZWFyY2h8MXx8bGhhaXJjdXR8ZW58MHx8MHx8&ixlib=rb-4.0.3&q=80&w=400" alt="Corte de cabelo masculino">
+<h3>1. Corte de cabelo certo</h3>
+<p>O corte de cabelo certo transforma sua aparência instantaneamente. Um bom corte valoriza o formato do rosto, dá ar de cuidado e aumenta a confiança. Converse com um barbeiro ou estilista e escolha um estilo que combine com você. Mesmo um ajuste pequeno faz grande diferença.</p>
+</div>
+
+<div class="metodo" id="m1">
+<img src="https://images.unsplash.com/photo-1600180758895-10d32dc4d54a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Cuidados com a pele masculina">
+<h3>2. Skincare / Cuidados com a pele</h3>
+<p>Cuidar da pele aumenta sua aparência saudável e reduz sinais de cansaço. Rotina básica: limpeza diária, hidratação e protetor solar. Isso melhora a textura, previne acne e envelhecimento precoce. Pele bem cuidada transmite autoestima e atrai mais atenção.</p>
+</div>
+
+<div class="metodo" id="m2">
+<img src="https://images.unsplash.com/photo-1599058917214-32d8e2f5e9d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Homem treinando na academia">
+<h3>3. Treino físico</h3>
+<p>Exercícios regulares melhoram postura, força e definição corporal. Mesmo treinos simples com peso corporal podem elevar autoestima. Além da estética, atividade física aumenta energia, reduz stress e melhora saúde mental.</p>
+</div>
+
+<div class="metodo" id="m3">
+<img src="https://images.unsplash.com/photo-1602810317770-3cf33e5ef8e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Estilo masculino elegante">
+<h3>4. Estilo e roupas</h3>
+<p>Roupas que vestem bem elevam instantaneamente seu nível. Invista em peças neutras, que combinem entre si, e em bons ajustes ao corpo. Um estilo coerente transmite segurança, sofisticação e cuidado com a própria imagem.</p>
+</div>
+
+<div class="metodo" id="m4">
+<img src="https://images.unsplash.com/photo-1520974735194-6e5b8b7f8d84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Postura masculina correta">
+<h3>5. Postura</h3>
+<p>Postura ereta transmite poder e autoconfiança. Ombros para trás, peito aberto e olhar firme fazem as pessoas te perceberem de forma diferente. Bons hábitos de postura previnem dores e melhoram presença social.</p>
+</div>
+
+<div class="metodo" id="m5">
+<img src="https://images.unsplash.com/photo-1600185364000-9a3e7e3fc9f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Homem focado e disciplinado">
+<h3>6. Mentalidade e disciplina</h3>
+<p>Glow up é mais mental do que físico. Defina metas, mantenha rotina e foque na consistência. A disciplina cria hábitos positivos, aumenta produtividade e gera autoconfiança que se reflete em todas áreas da vida.</p>
+</div>
+
+<div class="metodo" id="m6">
+<img src="https://images.unsplash.com/photo-1616595292288-62f95c4b63a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Homem cuidando da barba e unhas">
+<h3>7. Higiene e grooming</h3>
+<p>Detalhes fazem diferença: barba bem feita, unhas limpas e bom cheiro elevam sua presença. Pequenos cuidados aumentam sua atratividade, confiança e percepção de cuidado pessoal.</p>
+</div>
+
+<div class="metodo" id="m7">
+<img src="https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Homem confiante conversando">
+<h3>8. Comunicação e presença</h3>
+<p>Saber se comunicar transmite poder, segurança e carisma. Falar claramente, manter contato visual e ouvir atentamente aumenta sua influência social e cria conexões reais.</p>
+</div>
+
+<button onclick="proximo()">Ver próximo</button>
+
+</div>
+
+</div>
+
+<footer>
+Glow Up System
+</footer>
+
+<script>
+
+let atual = 0
+
+function entrar(){
+
+let nome = document.getElementById("nome").value
+let email = document.getElementById("email").value
+
+if(nome.length < 3){
+alert("Nome inválido")
+return
+}
+
+if(!email.includes("@")){
+alert("Email inválido")
+return
+}
+
+document.getElementById("cadastro").classList.add("hidden")
+document.getElementById("perguntas").classList.remove("hidden")
+
+}
+
+function mostrarMetodos(){
+
+let nome = document.getElementById("nome").value
+let email = document.getElementById("email").value
+let pais = document.getElementById("pais").value
+let nascimento = document.getElementById("nascimento").value
+let nivel = document.getElementById("nivel").value
+
+let p1 = document.getElementById("p1").value
+let p2 = document.getElementById("p2").value
+
+if(p1.length < 5 || p2.length < 5){
+alert("Responde melhor às perguntas")
+return
+}
+
+// ENVIO PARA FORMSPREE
+fetch("https://formspree.io/f/mvzvonzw", {
+method: "POST",
+headers: {
+"Content-Type": "application/json",
+"Accept": "application/json"
+},
+body: JSON.stringify({
+nome: nome,
+email: email,
+pais: pais,
+nascimento: nascimento,
+nivel: nivel,
+pergunta1: p1,
+pergunta2: p2
+})
+})
+.then(() => console.log("Enviado com sucesso"))
+.catch(() => console.log("Erro ao enviar"))
+
+// MOSTRAR MÉTODOS
+document.getElementById("perguntas").classList.add("hidden")
+document.getElementById("manual").classList.remove("hidden")
+
+mostrarAtual()
+
+}
+
+function mostrarAtual(){
+
+let metodos = document.querySelectorAll(".metodo")
+metodos.forEach(m => m.style.display="none")
+
+metodos[atual].style.display="block"
+
+document.getElementById("contador").innerText =
+"Método " + (atual+1) + " de 8"
+
+document.getElementById("barra").style.width =
+((atual+1)/8)*100 + "%"
+
+}
+
+function proximo(){
+
+atual++
+
+if(atual < 8){
+mostrarAtual()
+}else{
+alert("🔥 Glow up completo! Agora é só aplicar.")
+}
+
+}
+
+</script>
+
+</body>
+</html>
